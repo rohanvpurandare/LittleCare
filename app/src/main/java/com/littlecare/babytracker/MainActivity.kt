@@ -44,8 +44,8 @@ import com.littlecare.babytracker.ui.theme.TextSecondary
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge(
-            statusBarStyle = SystemBarStyle.dark(oledBlack.toArgb()),
-            navigationBarStyle = SystemBarStyle.dark(oledSurface.toArgb())
+            statusBarStyle = SystemBarStyle.dark(OledBlack.toArgb()),
+            navigationBarStyle = SystemBarStyle.dark(OledSurface.toArgb())
         )
         super.onCreate(savedInstanceState)
 
@@ -95,7 +95,7 @@ private fun LittleCareApp(viewModel: BabyViewModel) {
 
         Scaffold(
             bottomBar = {
-                NavigationBar(containerColor = oledSurface) {
+                NavigationBar(containerColor = OledSurface) {
                     NavigationBarItem(
                         selected = selectedTab == 0,
                         onClick = { selectedTab = 0 },
